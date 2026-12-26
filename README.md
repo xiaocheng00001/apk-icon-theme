@@ -106,7 +106,7 @@ icon_003=com.android.settings
  
 # ！！！
 # - 代码不唯一，有变动自行ai
-可下载：[name.sh](1.sh)
+可下载：[1.sh(name.sh)](https://github.com/xiaocheng00001/apk-icon-theme/blob/ae12063983b5a5b7517f86e04c7bff27043ddb93/1.sh)
 
 ``` bash
   
